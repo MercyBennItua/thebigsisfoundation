@@ -10,18 +10,21 @@
   <meta property="og:image" content="https://thebigsisfoundation.com/assets/img/squad.jpg">
   <meta property="og:url" content="https://thebigsisfoundation.com/">
   <meta name="theme-color" content="#FE3C90">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=National+Park:wght@300;400;500;600;700;800&family=Permanent+Marker&family=Caveat:wght@700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/styles.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+
+<div class="progress" aria-hidden="true"><span></span></div>
 
 <header class="nav">
   <div class="wrap nav__inner">
     <a class="brand" href="#top" aria-label="The Big Sister Foundation home">
-      <img src="assets/logo-mark.svg" alt="" width="32" height="44">
+      <img src="/assets/logo-mark.svg" alt="" width="32" height="44">
       <span>The Big Sister<br>Foundation</span>
     </a>
     <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">
@@ -33,7 +36,7 @@
       <a href="#impact">Impact</a>
       <a href="#moments">Stories</a>
       <a href="#get-involved">Get involved</a>
-      <a class="btn btn--pink" href="#get-involved">Donate</a>
+      <a class="btn btn--pink magnetic" href="#get-involved">Donate</a>
     </nav>
   </div>
 </header>
@@ -43,35 +46,44 @@
   <!-- HERO -->
   <section class="hero wrap">
     <div class="hero__text">
-      <p class="eyebrow eyebrow--lav">Est. 2024 · Port Harcourt, Nigeria</p>
-      <h1>Every girl deserves a <span class="pink">big sister.</span></h1>
+      <p class="eyebrow eyebrow--lav" data-intro>Est. 2024 · Port Harcourt, Nigeria</p>
+      <h1 class="split" aria-label="Every girl deserves a big sister.">
+        <span class="line">Every girl</span>
+        <span class="line">deserves a</span>
+        <span class="line pink">big sister.
+          <svg class="underline" viewBox="0 0 420 30" aria-hidden="true"><path d="M6 20C80 6 150 26 220 14C290 2 350 22 414 10" fill="none" stroke="#FE3C90" stroke-width="7" stroke-linecap="round"/></svg>
+        </span>
+      </h1>
       <div class="hero__note" aria-hidden="true">
-        <svg viewBox="0 0 120 70" width="110"><path d="M6 60C30 20 70 8 108 18M108 18L92 6M108 18L96 34" fill="none" stroke="#0A0909" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg viewBox="0 0 120 70" width="110"><path class="draw" d="M6 60C30 20 70 8 108 18M108 18L92 6M108 18L96 34" fill="none" stroke="#0A0909" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span>that's us!</span>
       </div>
-      <p class="lead">We mentor, educate and show up for girls — with honest talks, sanitary pads, school fees and a whole community cheering them on.</p>
-      <div class="actions">
-        <a class="btn btn--ink" href="#get-involved">Become a Big Sis</a>
-        <a class="btn btn--outline" href="#get-involved">Give a pad pack</a>
+      <p class="lead" data-intro>We mentor, educate and show up for girls — with honest talks, sanitary pads, school fees and a whole community cheering them on.</p>
+      <div class="actions" data-intro>
+        <a class="btn btn--ink magnetic" href="#get-involved">Become a Big Sis</a>
+        <a class="btn btn--outline magnetic" href="#get-involved">Give a pad pack</a>
       </div>
     </div>
     <div class="hero__collage">
-      <figure class="polaroid p1"><img src="assets/img/health-talk.jpg" alt="A Big Sis volunteer leads a health talk in a classroom"><figcaption>Health talk day</figcaption></figure>
-      <figure class="polaroid p2"><img src="assets/img/pad-drive.jpg" alt="Smiling schoolgirls holding up pink Big Sis pad packs"><figcaption>Pad drive ♡</figcaption></figure>
-      <figure class="polaroid p3"><img src="assets/img/squad.jpg" alt="The Big Sister Foundation team in pink shirts"><figcaption>The Big Sis squad</figcaption></figure>
+      <svg class="float-heart fh1" viewBox="0 0 200 180" aria-hidden="true"><path d="M100 165C30 115 8 80 22 45C36 10 82 8 100 45C118 8 164 10 178 45C192 80 170 115 100 165Z" fill="#FCCFFF"/></svg>
+      <svg class="float-heart fh2" viewBox="0 0 200 180" aria-hidden="true"><path d="M100 165C30 115 8 80 22 45C36 10 82 8 100 45C118 8 164 10 178 45C192 80 170 115 100 165Z" fill="none" stroke="#A878D9" stroke-width="12"/></svg>
+      <figure class="polaroid p1" data-depth="0.6" data-rot="5"><img src="/assets/img/health-talk.jpg" alt="A Big Sis volunteer leads a health talk in a classroom"><figcaption>Health talk day</figcaption></figure>
+      <figure class="polaroid p2" data-depth="1.2" data-rot="-6"><img src="/assets/img/pad-drive.jpg" alt="Smiling schoolgirls holding up pink Big Sis pad packs"><figcaption>Pad drive ♡</figcaption></figure>
+      <figure class="polaroid p3" data-depth="0.9" data-rot="-3"><img src="/assets/img/squad.jpg" alt="The Big Sister Foundation team in pink shirts"><figcaption>The Big Sis squad</figcaption></figure>
     </div>
+    <a class="scroll-cue" href="#about" aria-label="Scroll to learn more"><span></span></a>
   </section>
 
   <!-- LETTER -->
   <section id="about" class="wrap">
-    <div class="letter">
+    <div class="letter" data-letter>
       <div class="letter__body">
-        <p class="marker plum letter__hi">Dear little sis,</p>
-        <p class="letter__text">We’re building a world where every young girl has guidance, opportunities and a strong support system. A safe and inclusive space to grow, learn and become confidently, unapologetically you.</p>
-        <p class="script pink">With love — your Big Sis</p>
+        <p class="marker plum letter__hi"><span class="write">Dear little sis,</span></p>
+        <p class="letter__text reveal-words">We’re building a world where every young girl has guidance, opportunities and a strong support system. A safe and inclusive space to grow, learn and become confidently, unapologetically you.</p>
+        <p class="script pink letter__sign"><span class="write">With love — your Big Sis</span></p>
       </div>
-      <img class="letter__mark" src="assets/logo-mark-plum.svg" alt="" aria-hidden="true">
-      <svg class="letter__heart" viewBox="0 0 200 180" aria-hidden="true"><path d="M100 165C30 115 8 80 22 45C36 10 82 8 100 45C118 8 164 10 178 45C192 80 170 115 100 165Z" fill="none" stroke="#fff" stroke-width="10" stroke-linejoin="round"/></svg>
+      <img class="letter__mark" src="/assets/logo-mark-plum.svg" alt="" aria-hidden="true">
+      <svg class="letter__heart" viewBox="0 0 200 180" aria-hidden="true"><path class="draw-scrub" d="M100 165C30 115 8 80 22 45C36 10 82 8 100 45C118 8 164 10 178 45C192 80 170 115 100 165Z" fill="none" stroke="#fff" stroke-width="10" stroke-linejoin="round"/></svg>
     </div>
   </section>
 
@@ -79,29 +91,29 @@
   <section id="programmes" class="wrap section">
     <div class="section__head">
       <div>
-        <p class="eyebrow eyebrow--pink">What big sisters do</p>
-        <h2>Four ways we show up.</h2>
+        <p class="eyebrow eyebrow--pink" data-reveal>What big sisters do</p>
+        <h2 class="split-words">Four ways we show up.</h2>
       </div>
-      <p class="muted">Through mentorship, educational programmes and a supportive community — equipping girls with the tools and confidence to thrive in all aspects of life.</p>
+      <p class="muted" data-reveal>Through mentorship, educational programmes and a supportive community — equipping girls with the tools and confidence to thrive in all aspects of life.</p>
     </div>
     <div class="cards4">
-      <article class="prog">
-        <img src="assets/img/mentor.jpg" alt="A mentor and four girls holding sanitary pad packs" loading="lazy">
+      <article class="prog tilt">
+        <div class="prog__img"><img src="/assets/img/mentor.jpg" alt="A mentor and four girls holding sanitary pad packs" loading="lazy"></div>
         <h3><span class="marker pink">01</span> Mentorship</h3>
         <p>Girls matched with trained female mentors for guidance, check-ins and real talk.</p>
       </article>
-      <article class="prog">
-        <img src="assets/img/pad-drive.jpg" alt="Girls celebrating with pink pad packs" loading="lazy">
+      <article class="prog tilt">
+        <div class="prog__img"><img src="/assets/img/pad-drive.jpg" alt="Girls celebrating with pink pad packs" loading="lazy"></div>
         <h3><span class="marker pink">02</span> Period Power</h3>
         <p>Pads, hygiene kits and honest talks on menstrual, reproductive and mental health in schools.</p>
       </article>
-      <article class="prog">
-        <img src="assets/img/health-talk.jpg" alt="Students listening in a classroom" loading="lazy">
+      <article class="prog tilt">
+        <div class="prog__img"><img src="/assets/img/health-talk.jpg" alt="Students listening in a classroom" loading="lazy"></div>
         <h3><span class="marker pink">03</span> School Support</h3>
         <p>We pay WAEC fees so exam day is about the exam, not the money.</p>
       </article>
-      <article class="prog">
-        <img src="assets/img/handout.jpg" alt="Volunteers handing out supplies to children" loading="lazy">
+      <article class="prog tilt">
+        <div class="prog__img"><img src="/assets/img/handout.jpg" alt="Volunteers handing out supplies to children" loading="lazy"></div>
         <h3><span class="marker pink">04</span> Community Love</h3>
         <p>Food drives, Christmas outreach, blood drives and care for mothers and children.</p>
       </article>
@@ -110,45 +122,55 @@
 
   <!-- IMPACT -->
   <section id="impact" class="wrap section impact">
-    <p class="impact__intro">Since January 2024, your kindness has…</p>
+    <p class="impact__intro" data-reveal>Since January 2024, your kindness has…</p>
     <div class="stats">
-      <div class="stat"><strong class="pink">920+</strong><svg class="squig" viewBox="0 0 220 20" aria-hidden="true"><path d="M4 12C30 2 40 18 66 10C92 2 102 18 128 10C154 2 164 18 190 10C200 7 208 8 216 10" fill="none" stroke="#FE3C90" stroke-width="5" stroke-linecap="round"/></svg><span>girls reached with period &amp; hygiene education</span></div>
-      <div class="stat"><strong>114</strong><span>students’ WAEC exam fees paid in full</span></div>
-      <div class="stat"><strong>100</strong><span>people fed on the streets in a single day</span></div>
-      <div class="stat"><strong>600ml+</strong><span>of blood donated to Rivers State University Teaching Hospital</span></div>
+      <div class="stat"><strong class="pink"><span class="count" data-to="920">920</span>+</strong><svg class="squig" viewBox="0 0 220 20" aria-hidden="true"><path class="draw" d="M4 12C30 2 40 18 66 10C92 2 102 18 128 10C154 2 164 18 190 10C200 7 208 8 216 10" fill="none" stroke="#FE3C90" stroke-width="5" stroke-linecap="round"/></svg><span>girls reached with period &amp; hygiene education</span></div>
+      <div class="stat"><strong><span class="count" data-to="114">114</span></strong><span>students’ WAEC exam fees paid in full</span></div>
+      <div class="stat"><strong><span class="count" data-to="100">100</span></strong><span>people fed on the streets in a single day</span></div>
+      <div class="stat"><strong><span class="count" data-to="600">600</span>ml+</strong><span>of blood donated to Rivers State University Teaching Hospital</span></div>
     </div>
   </section>
 
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Pad drives ✦ Health talks ✦ Mentorship ✦ School fees ✦ Food drives ✦ Blood drives ✦ Xmas outreach ✦&nbsp;</span>
+      <span>Pad drives ✦ Health talks ✦ Mentorship ✦ School fees ✦ Food drives ✦ Blood drives ✦ Xmas outreach ✦&nbsp;</span>
+    </div>
+  </div>
+
   <!-- MOMENTS -->
-  <section id="moments" class="wrap section">
-    <div class="section__head section__head--row">
-      <h2>Moments from the base</h2>
+  <section id="moments" class="moments-pin">
+    <div class="wrap section__head section__head--row">
+      <h2 class="split-words">Moments from the base</h2>
       <a class="pink link" href="https://www.instagram.com/thebigsis_base/" target="_blank" rel="noopener">@thebigsis_base ↗</a>
     </div>
     <div class="moments">
-      <figure class="polaroid m1"><img src="assets/img/school-crowd.jpg" alt="A crowd of students with pink gift bags outside a school" loading="lazy"></figure>
-      <figure class="polaroid m2"><img src="assets/img/handout.jpg" alt="Volunteers sharing supplies" loading="lazy"></figure>
-      <figure class="polaroid m3"><img src="assets/img/squad.jpg" alt="Big Sis volunteers by the waterside" loading="lazy"></figure>
-      <figure class="polaroid m4"><img src="assets/img/mentor.jpg" alt="Girls holding pad packs with a mentor" loading="lazy"></figure>
+      <figure class="polaroid m1"><img src="/assets/img/school-crowd.jpg" alt="A crowd of students with pink gift bags outside a school" loading="lazy"><figcaption>Abuloma, Oct ’25</figcaption></figure>
+      <figure class="polaroid m2"><img src="/assets/img/handout.jpg" alt="Volunteers sharing supplies" loading="lazy"><figcaption>Sharing is caring</figcaption></figure>
+      <figure class="polaroid m3"><img src="/assets/img/squad.jpg" alt="Big Sis volunteers by the waterside" loading="lazy"><figcaption>Squad goals</figcaption></figure>
+      <figure class="polaroid m4"><img src="/assets/img/mentor.jpg" alt="Girls holding pad packs with a mentor" loading="lazy"><figcaption>Big sis love ♡</figcaption></figure>
+      <figure class="polaroid m5"><img src="/assets/img/pad-drive.jpg" alt="Girls cheering with pink bags" loading="lazy"><figcaption>Period power!</figcaption></figure>
+      <figure class="polaroid m6"><img src="/assets/img/health-talk.jpg" alt="A health talk in a classroom" loading="lazy"><figcaption>Real talk</figcaption></figure>
     </div>
   </section>
 
   <!-- GET INVOLVED -->
   <section id="get-involved" class="wrap section">
-    <h2>Pull up a chair, sis.</h2>
-    <p class="muted">There’s a seat for everyone at the base.</p>
+    <h2 class="split-words">Pull up a chair, sis.</h2>
+    <p class="muted" data-reveal>There’s a seat for everyone at the base.</p>
     <div class="cards3">
-      <a class="gi gi--pink" href="https://www.instagram.com/thebigsis_base/" target="_blank" rel="noopener">
+      <a class="gi gi--pink tilt" href="https://www.instagram.com/thebigsis_base/" target="_blank" rel="noopener">
         <h3>Donate</h3>
         <p>Fund pads, school fees, food drives and mentorship for girls in Port Harcourt.</p>
         <span class="marker">Give now →</span>
       </a>
-      <a class="gi gi--lav" href="https://www.instagram.com/thebigsis_base/" target="_blank" rel="noopener">
+      <a class="gi gi--lav tilt" href="https://www.instagram.com/thebigsis_base/" target="_blank" rel="noopener">
         <h3>Volunteer</h3>
         <p>Mentor, teach, pack kits — bring your big-sis energy.</p>
         <span class="marker">Join us →</span>
       </a>
-      <a class="gi gi--ink" href="https://www.instagram.com/thebigsis_base/" target="_blank" rel="noopener">
+      <a class="gi gi--ink tilt" href="https://www.instagram.com/thebigsis_base/" target="_blank" rel="noopener">
         <h3>Partner</h3>
         <p>Brands, schools and clinics: let’s reach the next 1,000 girls together.</p>
         <span class="marker">Let’s talk →</span>
@@ -158,28 +180,31 @@
 
   <!-- PARTNERS -->
   <section class="wrap partners">
-    <p class="eyebrow eyebrow--lav">Standing with us</p>
+    <p class="eyebrow eyebrow--lav" data-reveal>Standing with us</p>
     <ul>
-      <li>She Inc.</li>
-      <li>Path4Her</li>
-      <li class="partners__ghost">Your logo here?</li>
+      <li data-reveal>She Inc.</li>
+      <li data-reveal>Path4Her</li>
+      <li class="partners__ghost" data-reveal>Your logo here?</li>
     </ul>
   </section>
 </main>
 
 <footer class="footer">
+  <div class="hearts" aria-hidden="true"></div>
   <div class="wrap">
     <div class="footer__top">
-      <h2>Be someone’s<br>big sister.</h2>
-      <img src="assets/logo-mark-white.svg" alt="" aria-hidden="true" class="footer__mark">
+      <h2 class="split" aria-label="Be someone’s big sister."><span class="line">Be someone’s</span><span class="line">big sister.</span></h2>
+      <img src="/assets/logo-mark-white.svg" alt="" aria-hidden="true" class="footer__mark">
     </div>
     <div class="footer__grid">
-      <form class="signup" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thank you ♡';">
+      <form class="signup" id="signup" novalidate>
         <label for="email">Get Big Sis letters in your inbox</label>
         <div class="signup__row">
-          <input id="email" type="email" placeholder="your@email.com" required>
-          <button class="btn btn--ink" type="submit">Subscribe</button>
+          <input id="email" name="email" type="email" placeholder="your@email.com" autocomplete="email" required>
+          <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn btn--ink magnetic" type="submit">Subscribe</button>
         </div>
+        <p class="signup__msg" role="status" aria-live="polite"></p>
       </form>
       <nav class="footer__links" aria-label="Footer">
         <a href="#about">About</a><a href="#programmes">Programmes</a>
@@ -191,11 +216,9 @@
   </div>
 </footer>
 
-<script>
-  const t=document.querySelector('.nav__toggle'),l=document.querySelector('.nav__links');
-  t.addEventListener('click',()=>{const o=l.classList.toggle('open');t.setAttribute('aria-expanded',o)});
-  l.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{l.classList.remove('open');t.setAttribute('aria-expanded',false)}));
-  document.getElementById('yr').textContent=new Date().getFullYear();
-</script>
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/lenis.min.js" defer></script>
+<script src="/main.js" defer></script>
 </body>
 </html>

@@ -1,5 +1,8 @@
 # The Big Sister Foundation website
 
-Static site for https://thebigsisfoundation.com, hosted on GitHub Pages.
+Live at https://thebigsisfoundation.com — hosted on Vercel, deployed automatically from `main`.
 
-Edit `index.html` and `styles.css`; photos live in `assets/img`. Pushing to `main` publishes automatically.
+- `index.html`, `styles.css` — the page
+- `main.js` — motion (GSAP + ScrollTrigger + Lenis, in `assets/vendor`)
+- `api/subscribe.js` — newsletter sign-ups, saved to Upstash Redis (hash `newsletter:subscribers`)
+- `assets/img` — photos
