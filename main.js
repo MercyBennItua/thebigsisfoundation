@@ -1,4 +1,4 @@
-/* The Big Sister Foundation — motion + interactions */
+/* The Big Sister Foundation: motion + interactions */
 (() => {
   const html = document.documentElement;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
