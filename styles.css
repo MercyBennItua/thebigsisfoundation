@@ -162,6 +162,12 @@ html:not(.js) .p1,.no-anim .p1{transform:rotate(5deg)} html:not(.js) .p2,.no-ani
 .partners{padding:100px 0 120px}
 .partners ul{list-style:none;display:flex;flex-wrap:wrap;gap:24px 80px;font-size:26px;font-weight:700;color:#6E6469}
 .partners__ghost{color:#B9AEB5}
+.partner-link{position:relative;transition:color .3s}
+.partner-link span{display:inline-block;font-size:.7em;transition:transform .35s var(--ease)}
+.partner-link::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:3px;border-radius:3px;background:var(--pink);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+.partner-link:hover{color:var(--pink)}
+.partner-link:hover::after{transform:scaleX(1);transform-origin:left}
+.partner-link:hover span{transform:translate(3px,-3px)}
 
 /* footer */
 .footer{position:relative;overflow:hidden;background:var(--pink);color:#fff;padding:100px 0 40px}
